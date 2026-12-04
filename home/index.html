@@ -14,9 +14,22 @@
   {{ message }}
 </div>
 
+<div id="app2">
+  <div>
+    <figure v-for="x in manyFoods">
+      <img v-bind:src="x.url">
+      <figcaption>{{ x.name }}</figcaption>
+    </figure>
+  </div>
+  
+
+</div>
+
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <link rel="stylesheet" href="css/rwd.css">
+<link rel="stylesheet" href="css/food.css">
 <script src="js/vues.js"></script>
+<script src="js/food.js"></script>
 
 <div class="grid-container">
 
