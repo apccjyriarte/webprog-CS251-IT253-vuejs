@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #5e9db4;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.grid-container {
+  display: grid;
+  gap: 10px;
+}
+
+.header {
+  padding: 16px;
+  background-color: #37bae5;
+  color: #ffffff;
+  text-align: center;
+}
+
+.header > h1 {
+  font-size: clamp(44px, 6vw, 56px);
+}
+
+.pill-navbar {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+
+.pill-navbar a {
+  color: #17647d;
+  text-decoration: none;
+}
+
+.pill-navbar a:hover {
+  color: #0099cc;
+  text-decoration: underline;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-list {
+  padding: 0;
+  list-style-position: inside;
+}
+
+.profile-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 20px;
+}
+
+.profile-pill {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+.profile-pill-inside {
+  flex: 1;
+  margin: 2px;
+  padding: 20px;
+  background-color: #caf7ff;
+  border-radius: 12px;
+}
+
+
+.gallery-pill {
+  grid-column: 1 / -1;
+}
+
+.about-photo-card {
+  width: min(100%, 240px);
+  margin: 0 auto 20px;
+  padding: 8px;
+  background-color: #eaf6fa;
+  border-radius: 10px;
+}
+
+.about-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+#education > h5,
+#education > p {
+  text-align: center;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-grid,
+.games-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 16px;
+}
+
+.game-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 599px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

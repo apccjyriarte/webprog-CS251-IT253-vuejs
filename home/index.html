@@ -1,21 +1,98 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>My first Vue page</title>
-<link rel="stylesheet" href="css/style.css">
+<title>Page Title</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/rwd.css">
 </head>
 <body>
 
-<h1>Vue Example</h1>
+<div class="grid-container">
 
-<p>The message is taken from 'data' inside the Vue instance by writing {{ message }} inside the div with id="app".</p>
-
-<div id="app">
-  {{ message }}
+<div class="header">
+  <h1>Welcome to my Web Page</h1>
+  <div class="container py-4">
+    <nav class="pill-navbar" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/tree/feature/2_CJY_customize_my_website">Check how the page works here</a></li>
+      </ul>
+    </nav>
+  </div>
 </div>
+  
+</div>
+<div class="grid-container profile-grid">
+  <div class="profile-pill">
+    <div class="profile-pill-inside">
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="about-photo-card">
+          <img src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/Image.jpg?raw=true" alt="My photo">
+        </div>
+        <p>My name is <strong>Cyril Johann P. Yriarte</strong>, but you can call me by my nickname, <strong>Cy</strong>.</p>
+        <p>I like using my phone a lot, as well as my other devices.</p>
+      </section>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/vues.js"></script>
+      <section id="experience">
+        <h2>IT Experience</h2>
+        <ul class="detail-list">
+        <li>Currently learning about HTML and Github</li>
+        </ul>
+      </section>
 
+      <section id="education">
+        <h2>Education / Achievements</h2>
+        <div class="about-photo-card">
+          <img src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/APCLOGO.jpg?raw=true" alt="My photo">
+        </div>
+        <h5>2nd year BSCS student at Asia Pacific College</h5>
+        <p>(by the time im making this)</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="profile-pill">
+        <div class="profile-pill-inside">
+    <section id="hobbies">
+      <h2>Hobbies & Interests</h2>
+      <ul class="detail-list">
+        <li>I like playing video games and reading manga.</li>
+      </ul>
+      <h4>Games I've Recently Tried:</h4>
+      <div class="games-gallery-grid">
+        <div class="game-card">
+          <img class="game-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/GOW.jpg?raw=true" alt="God of War">
+          <h5>God of War</h5>
+        </div>
+        <div class="game-card">
+          <img class="game-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/spiderman%20remastered%20image.jpg?raw=true" alt="Spider-Man Remastered">
+          <h5>Marvel's Spider-Man Remastered</h5>
+        </div>
+      </div>
+    </section>
+
+    <section id="goals">
+      <h2>Goals in Life / Dreams</h2>
+      <ul class="detail-list">
+        <li>Become a game developer.</li>
+        <li>Earn enough money to live comfortably with me and my family.</li>
+      </ul>
+    </section>
+  </div>
+</div>
+  <div class="profile-pill gallery-pill">
+    <div class="profile-pill-inside">
+    <section id="gallery">
+      <h2>Picture Gallery</h2>
+      <div class="gallery-grid">
+        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/main/home/3.JPG?raw=true" alt="Gallery photo 1">
+        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/1.JPG?raw=true" alt="Gallery photo 2">
+        <img class="gallery-photo" src="https://github.com/apccjyriarte/webprog-CS251_IT253-html-lessons/blob/feature/2_CJY_customize_my_website/home/4.jpg?raw=true" alt="Gallery photo 3">
+      </div>
+    </section>
+  </div>
+  </div>
+</div>
 </body>
 </html>
