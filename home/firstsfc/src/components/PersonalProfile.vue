@@ -1,12 +1,5 @@
 <template>
-  <div>
-    <h2>{{ name }}</h2>
-    <p>{{ message }}</p>
-  </div>
-</template>
-
-<script>
-<div class="grid-container">
+  <div class="grid-container">
 
 <div class="header">
   <h1>Welcome to my Web Page</h1>
@@ -95,9 +88,19 @@
   </div>
   </div>
 </div>
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script src="js/gallery.js"></script>
-<script src="js/gamegallery.js"></script>
+</template>
+
+<script>
+import { PhotoGallery } from './js/gallery.js'
+import { ManyGames } from './js/gamegallery.js'
+export default {
+  data() {
+    return {
+      PhotoGallery,
+      ManyGames
+    }
+  }
+};
 </script>
 
 <style>
@@ -227,13 +230,15 @@ body {
   border-radius: 8px;
 }
 
-.gallery-grid #app {
+/* CHANGED: was .gallery-grid #app */
+.gallery-grid .gallery-items {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
   gap: 16px;
 }
 
-.gallery-grid #app figure {
+/* CHANGED: was .gallery-grid #app figure */
+.gallery-grid .gallery-items figure {
   margin: 0;
 }
 
@@ -271,4 +276,4 @@ body {
     grid-template-columns: 1fr;
   }
 }
-  </style>
+</style>
