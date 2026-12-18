@@ -17,7 +17,7 @@ export default {
 </script>
 
 <style>
-{
+  .orange {
     border: dashed black 1px;
     display: inline-block;
     margin: 10px;
