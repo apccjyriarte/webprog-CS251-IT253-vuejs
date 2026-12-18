@@ -227,3 +227,10 @@ body {
   display: block;
   width: 100%;
 }
+
+@media (max-width: 599px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
