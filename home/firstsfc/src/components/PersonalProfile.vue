@@ -98,6 +98,182 @@
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/gallery.js"></script>
 <script src="js/gamegallery.js"></script>
+<<<<<<< HEAD
+</script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #5e9db4;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.grid-container {
+  display: grid;
+}
+
+.header {
+  padding: 16px;
+  background-color: #37bae5;
+  color: #ffffff;
+  text-align: center;
+}
+
+.header > h1 {
+  font-size: clamp(44px, 6vw, 56px);
+}
+
+.pill-navbar {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+
+.pill-navbar a {
+  color: #17647d;
+  text-decoration: none;
+}
+
+.pill-navbar a:hover {
+  color: #0099cc;
+  text-decoration: underline;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-list {
+  padding: 0;
+  list-style-position: inside;
+}
+
+.profile-pill-inside section > h2 {
+  font-size: clamp(1.3rem, 3.2vw, 1.8rem);
+}
+
+.profile-grid {
+  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 20px;
+}
+
+.profile-pill,
+.profile-pill-personal {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+.profile-pill-inside {
+  flex: 1;
+  margin: 2px;
+  padding: 20px;
+  background-color: #caf7ff;
+  border-radius: 12px;
+}
+
+.gallery-pill {
+  grid-column: 1 / -1;
+  min-height: 20rem;
+}
+
+.about-photo-card {
+  width: 62%;
+  margin: 0 auto 20px;
+  padding: 8px;
+  background-color: #eaf6fa;
+  border-radius: 10px;
+}
+
+.about-photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+#education .education-info {
+  font-size: 150%;
+  text-align: center;
+}
+
+#education .education-note {
+  font-size: 70%;
+  text-align: center;
+}
+#experience li {
+  font-size: 110%;
+}
+
+.gallery-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-grid #app {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 16px;
+}
+
+.gallery-grid #app figure {
+  margin: 0;
+}
+
+.games-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 20px;
+}
+
+.games-gallery-grid .game-card {
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  background-color: #caf7ff;
+  border-radius: 12px;
+}
+
+.games-gallery-grid .game-photo {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 30vw, 360px);
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.games-gallery-grid figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+@media (max-width: 599px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  </style>
+=======
 };
 </script>
 
@@ -110,3 +286,4 @@
     background-color: orange;
   }
   </style>
+>>>>>>> 24a80306f090ceae325ad366ff0ec2b006f13f78
