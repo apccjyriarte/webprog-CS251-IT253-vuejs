@@ -1,13 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<title>Page Title</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/rwd.css">
-</head>
-<body>
+<template>
+  <div>
+    <h2>{{ name }}</h2>
+    <p>{{ message }}</p>
+  </div>
+</template>
 
+<script>
 <div class="grid-container">
 
 <div class="header">
@@ -100,5 +98,15 @@
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/gallery.js"></script>
 <script src="js/gamegallery.js"></script>
-</body>
-</html>
+};
+</script>
+
+<style>
+  .orange {
+    border: dashed black 1px;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px;
+    background-color: orange;
+  }
+  </style>
