@@ -98,7 +98,6 @@
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/gallery.js"></script>
 <script src="js/gamegallery.js"></script>
-<<<<<<< HEAD
 </script>
 
 <style>
@@ -273,17 +272,3 @@ body {
   }
 }
   </style>
-=======
-};
-</script>
-
-<style>
-  .orange {
-    border: dashed black 1px;
-    display: inline-block;
-    margin: 10px;
-    padding: 10px;
-    background-color: orange;
-  }
-  </style>
->>>>>>> 24a80306f090ceae325ad366ff0ec2b006f13f78
