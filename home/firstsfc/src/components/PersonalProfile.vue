@@ -91,8 +91,8 @@
 </template>
 
 <script>
-import { PhotoGallery } from './js/gallery.js'
-import { ManyGames } from './js/gamegallery.js'
+import { PhotoGallery } from '../js/gallery.js
+import { ManyGames } from '../js/gamegallery.js
 
 export default {
   data() {
