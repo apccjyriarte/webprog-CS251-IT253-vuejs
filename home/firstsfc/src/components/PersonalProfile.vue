@@ -226,6 +226,48 @@ body {
 .gallery-photo {
   display: block;
   width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-grid .gallery-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 16px;
+}
+
+.gallery-grid .gallery-items figure {
+  margin: 0;
+}
+
+.games-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 20px;
+}
+
+.games-gallery-grid .game-card {
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  background-color: #caf7ff;
+  border-radius: 12px;
+}
+
+.games-gallery-grid .game-photo {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 30vw, 360px);
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.games-gallery-grid figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 1.25rem;
 }
 
 @media (max-width: 599px) {
